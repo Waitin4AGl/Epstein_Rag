@@ -1,8 +1,6 @@
 # EpsteinFiles-RAG
 A RAG pipeline implementation built on the 'Epstein Files 20K' dataset from Hugging Face (Teyler).
 
-![Recording 2026-02-10 230408](https://github.com/user-attachments/assets/e7378680-b113-442e-b112-7745197ade65)
-
 Dataset source:  
 👉 https://huggingface.co/datasets/teyler/epstein-files-20k
 
