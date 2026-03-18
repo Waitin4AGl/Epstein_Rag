@@ -91,13 +91,6 @@ Answer (Context-only)
 
 ---
 
-## 👤 Author
-
-Built by **Ankit Kumar Nayak**  
-Full-Stack Developer | AI & RAG Systems
-
----
-
 ## 💬 Support
 
 If you encounter issues or want to extend this project:

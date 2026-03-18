@@ -22,7 +22,7 @@ embeddings = HuggingFaceEmbeddings(
 # -----------------------------
 db = Chroma(
     collection_name="epstein",
-    persist_directory="./chroma_db",
+    persist_directory="ingest/chroma_db",
     embedding_function=embeddings
 )
 
@@ -70,11 +70,11 @@ prompt = ChatPromptTemplate.from_messages([
 def ask(question: str):
     docs = retriever.invoke(question)
 
-    print("Retrieved docs:", len(docs))
-    print(docs[0].page_content[:500])
-
     if not docs:
         return {"answer": "I could not find this information in the documents."}
+
+    print("Retrieved docs:", len(docs))
+    print(docs[0].page_content[:1000])
 
     context = "\n\n".join(d.page_content for d in docs)
 

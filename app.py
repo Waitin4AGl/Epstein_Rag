@@ -185,20 +185,6 @@ if st.session_state.qa:
         unsafe_allow_html=True
     )
 
-# -----------------------------
-# Footer
-# -----------------------------
-st.markdown(
-    """
-    <div class='footer'>
-        Made by 
-        <a href="https://github.com/AnkitNayak-eth" target="_blank"
-           style="color:#60a5fa; text-decoration:none; font-weight:600;">
-            Ankit ❤️
-        </a>
-    </div>
-    """,
-    unsafe_allow_html=True
-)
+
 
 
